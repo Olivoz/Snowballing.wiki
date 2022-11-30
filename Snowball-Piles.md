@@ -1,1 +1,1 @@
-### Snowball Piles
+### A vanilla friendly block with unique interactions!
