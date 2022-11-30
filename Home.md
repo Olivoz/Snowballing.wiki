@@ -1,7 +1,7 @@
-### Welcome to the Snowballing wiki!
+# Welcome to the Snowballing wiki!
 
 
-## Features
+### Features
 * Snowball Piles
 * Villagers
 * Freezing Snowballs
