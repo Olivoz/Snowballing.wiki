@@ -2,7 +2,7 @@
 
 Snowballing is a mod made by Olivo#3313(Lucas Sivars) and Nicolas Cage#0001(Seth Chernick). The mod was originally created for the [Curseforge 2022 Winterjam](https://winterjam.tophatcat.dev). The mod is based on some ideas from an overscoped, and unreleased, 2021 Winterjam mod from the same team.
 
-Snowballing is a mod meant to be a vanilla-friendly expansion on snowballs. The mod consists of 3 primary features with plenty of interactions between them.
+Snowballing is a mod meant to be a vanilla-friendly expansion on snowballs. The mod consists of 3 primary features with the goal of making them all dynamic.
 
 ### Features
 * [Snowball Piles](https://github.com/Olivoz/Snowballing/wiki/Snowball-Piles)
