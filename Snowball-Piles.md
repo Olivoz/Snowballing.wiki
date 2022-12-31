@@ -1,4 +1,5 @@
 ### A vanilla friendly block with unique interactions!
+![Snowball Making](https://user-images.githubusercontent.com/10240011/210120918-18462e4d-0b7c-4598-9aec-95e32ad64a70.gif)
 
 
 Snowball Piles are blocks that can be made by villagers and players. 
@@ -10,7 +11,7 @@ Snowball Piles are blocks that can be made by villagers and players.
 * Snowball piles slowly melt away in warmer biomes.
 * Still want to play with snowball piles in those warmer biomes? Theres a gamerule for that!
 
-![2022-12-30_16 04 11](https://user-images.githubusercontent.com/10240011/210120650-d40ada4b-144e-470e-a62f-896989055db2.png)
+![2022-12-30_16 04 11](https://user-images.githubusercontent.com/10240011/210120937-3c82f2dd-2a78-444b-acc3-8221f3da0f44.png)
 
 ¹: Doing the same action on a snowball pile will increase the stack up to the maximum of 6.
 
