@@ -3,6 +3,7 @@
 * The player may earn the Snow Sling as a reward for winning snowball fights with [Villagers](https://github.com/Olivoz/Snowballing/wiki/Villagers).
 * The Snow Sling can be filled by right-clicking on snowball piles, but can also take snowballs directly from a players inventory.
 * Getting hit by the Snow Sling will result in being knocked back away from the attack quite a bit. This could even result in death if one is poorly positioned.
+
 ![SnowSlingKnockback](https://user-images.githubusercontent.com/10240011/210130805-08a16905-1ad4-4960-adc4-8782c13bf4e9.png)
 
 
