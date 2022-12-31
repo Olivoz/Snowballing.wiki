@@ -4,9 +4,13 @@
 Snowball Piles are blocks that can be made by villagers and players. 
 * Villagers will make them randomly, and also when there are none nearby while snowball fighting. 
 * Players can make snowball piles in 3 ways:
-** Right-clicking on a snow layer with a shovel.¹
-** Crouch+Right-clicking on a snow layer with a snowball in hand.¹
-** Placing down Snowball Pile items.²
+* * Right-clicking on a snow layer with a shovel.¹
+* * Crouch+Right-clicking on a snow layer with a snowball in hand.¹
+* * Placing down Snowball Pile items.²
+* Snowball piles slowly melt away in warmer biomes.
+* Still want to play with snowball piles in those warmer biomes? Theres a gamerule for that!
+
+![2022-12-30_16 04 11](https://user-images.githubusercontent.com/10240011/210120650-d40ada4b-144e-470e-a62f-896989055db2.png)
 
 ¹: Doing the same action on a snowball pile will increase the stack up to the maximum of 6.
 ²: Snowball Pile Items can be acquired with a Silk Touch shovel.
