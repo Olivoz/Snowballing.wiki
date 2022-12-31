@@ -18,4 +18,5 @@ Snowball Piles are blocks that can be made by villagers and players.
 ¹: Doing the same action on a snowball pile will increase the stack up to the maximum of 6.
 
 ²: Snowball Pile Items can be acquired with a Silk Touch shovel.
+
 ![snowball_pile_HD](https://user-images.githubusercontent.com/10240011/210130916-f2037975-8f36-4a3e-a746-e657b1e87f44.png)
