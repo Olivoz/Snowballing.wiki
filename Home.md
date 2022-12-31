@@ -10,3 +10,4 @@ Snowballing is a mod meant to be a vanilla-friendly expansion on snowballs. The 
 * [Villagers](https://github.com/Olivoz/Snowballing/wiki/Villagers)
 * [Freezing Snowballs](https://github.com/Olivoz/Snowballing/wiki/freezing_snowballs)
 * [Snow Sling](https://github.com/Olivoz/Snowballing/wiki/Snow-Sling)
+* [Structural](https://github.com/Olivoz/Snowballing/wiki/Structural)
