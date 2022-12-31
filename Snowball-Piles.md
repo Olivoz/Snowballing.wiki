@@ -1,5 +1,5 @@
 ### A vanilla friendly block with unique interactions!
-![Snowball Piles](https://imgur.com/uPsMLqN)
+[Imgur](https://i.imgur.com/uPsMLqN.gifv)
 
 Snowball Piles are blocks that can be made by villagers and players. 
 * Villagers will make them randomly, and also when there are none nearby while snowball fighting. 
