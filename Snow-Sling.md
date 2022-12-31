@@ -1,4 +1,5 @@
 ### The Snow Sling is a fun way to enhance the power behind each snowball thrown.
+![snow_sling_full](https://user-images.githubusercontent.com/10240011/210130835-5dd9b322-c445-46c7-bdde-4a2cea35be8e.png)
 
 * The player may earn the Snow Sling as a reward for winning snowball fights with [Villagers](https://github.com/Olivoz/Snowballing/wiki/Villagers).
 * The Snow Sling can be filled by right-clicking on snowball piles, but can also take snowballs directly from a players inventory.
