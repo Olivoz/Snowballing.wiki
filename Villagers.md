@@ -1,4 +1,4 @@
-# The Villagers are getting in on all the fun!
+## The Villagers are getting in on all the fun!
 
 During their normal routines, Villagers may decide to start random snowball fights. 
 The player can engage in these snowball fights and earn rewards. 
